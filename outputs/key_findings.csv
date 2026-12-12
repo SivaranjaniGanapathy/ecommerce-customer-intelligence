@@ -1,0 +1,22 @@
+Area,Metric,Value,Note
+Customers,"Repeat buyers, % of customers",72.35,
+Customers,"Repeat buyers, % of revenue",96.77,
+Customers,"Champions, % of customers",25.22,
+Customers,"Champions, % of revenue",69.34,
+Customers,"Top 20% of customers, % of revenue",77.23,
+Retention,"At Risk + Cannot Lose Them, customers",499.0,
+Retention,"At Risk + Cannot Lose Them, past revenue (GBP)",1487468.38,"historical spend, not a forecast"
+Retention,"Inactive 181+ days, customers",2380.0,
+Retention,"Inactive 181+ days, past revenue (GBP)",2343864.78,
+Retention,"Inactive 181+ days, % of customer revenue",13.49,
+Seasonality,"Oct-Nov share of 2010 revenue, %",25.8,even spread would be 16.7%
+Seasonality,"Oct-Nov share of Jan-Nov 2011 revenue, %",28.85,even spread would be 18.2%
+Cancellations,"Order-level cancellation rate, %",17.14,
+Cancellations,"Line-level cancellation rate (products), %",1.75,correct baseline for product-level rates
+Cancellations,"Cherry Lights (79323*) line cancellation rate, %",28.05,
+Cancellations,Cherry Lights lines,1451.0,
+Cancellations,Cherry Lights cancelled value (GBP),17885.2,
+Cancellations,Cherry Lights gross sales (GBP),49185.1,
+Geography,UK % of revenue,85.67,
+Products,"Top 20% of StockCodes, % of revenue",78.23,
+Products,Top-15 revenue StockCodes with <5 orders,1.0,
