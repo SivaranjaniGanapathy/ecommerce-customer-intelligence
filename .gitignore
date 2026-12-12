@@ -1,0 +1,7 @@
+# data is not committed (large files; raw data is downloadable from UCI)
+data/
+powerbi/*.csv
+*.db
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
